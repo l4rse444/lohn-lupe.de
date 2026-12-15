@@ -1,9 +1,9 @@
 {
-  "stand": "2026-08-03",
+  "stand": "2026-12-15",
   "quelle": "Kassenmeldungen 2025/26; kanonisch: GKV-Spitzenverband Krankenkassenliste (§242 Abs. 5 SGB V)",
   "zusatzDefault": 2.9,
   "kkCheapest": {
-    "name": "AOK Rheinland-Pfalz/Saarland",
+    "name": "AOK Bremen/Bremerhaven",
     "rate": 2.47
   },
   "kassen": [
@@ -29,15 +29,15 @@
     ],
     [
       "AOK Bremen/Bremerhaven",
-      3.29
+      2.47
     ],
     [
       "AOK Hessen",
-      2.98
+      2.47
     ],
     [
       "AOK Niedersachsen",
-      2.98
+      2.47
     ],
     [
       "AOK Nordost",
@@ -61,7 +61,7 @@
     ],
     [
       "AOK Sachsen-Anhalt",
-      2.89
+      2.47
     ],
     [
       "IKK classic",
